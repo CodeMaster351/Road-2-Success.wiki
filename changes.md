@@ -1,3 +1,4 @@
+```css
 /* ===========================
    CHECKOUT TABLE
 =========================== */
@@ -271,3 +272,18 @@ button[type="submit"]:hover {
     font-weight: bold;
 }
 
+/* ===========================
+   FOOTER
+=========================== */
+.footer {
+    background: green;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}
+
+.footer p {
+    margin: 5px 0;
+}
+```
