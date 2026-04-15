@@ -1,4 +1,40 @@
-```css
+```css id="n5r8kx"
+/* ===========================
+   BASKET BUTTON (products page)
+=========================== */
+.basket-btn {
+    background-color: green;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.basket-btn:hover {
+    background-color: #005500;
+}
+
+/* ===========================
+   PRODUCT CARDS
+=========================== */
+.product-card h3 {
+    margin: 0 0 8px;
+    font-size: 16px;
+}
+
+.product-card .price {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.out-of-stock {
+    color: #ffcdd2;
+    font-size: 13px;
+    margin: 0;
+}
+
 /* ===========================
    CHECKOUT TABLE
 =========================== */
@@ -194,61 +230,6 @@
 }
 
 /* ===========================
-   FORMS
-=========================== */
-.form-box {
-    width: 340px;
-    margin: 40px auto;
-    background: #2d5fff;
-    padding: 30px;
-    color: white;
-    border-radius: 8px;
-}
-
-.form-box h2 {
-    margin-top: 0;
-    margin-bottom: 20px;
-}
-
-input[type="text"],
-input[type="email"],
-input[type="password"] {
-    width: 100%;
-    padding: 10px;
-    margin: 6px 0 12px;
-    border: none;
-    border-radius: 4px;
-    font-size: 14px;
-    box-sizing: border-box;
-}
-
-button[type="submit"] {
-    width: 100%;
-    padding: 11px;
-    background: green;
-    color: white;
-    border: none;
-    border-radius: 4px;
-    font-size: 15px;
-    cursor: pointer;
-    margin-top: 5px;
-}
-
-button[type="submit"]:hover {
-    background: #005500;
-}
-
-.form-link {
-    text-align: center;
-    margin-top: 15px;
-    font-size: 13px;
-}
-
-.form-link a {
-    color: #a5d6a7;
-}
-
-/* ===========================
    MESSAGES
 =========================== */
 .msg {
@@ -266,24 +247,5 @@ button[type="submit"]:hover {
 .msg.error {
     background-color: #ffcdd2;
     color: #b71c1c;
-}
-
-.msg.success a, .msg.error a {
-    font-weight: bold;
-}
-
-/* ===========================
-   FOOTER
-=========================== */
-.footer {
-    background: green;
-    color: white;
-    text-align: center;
-    padding: 10px;
-    margin-top: 20px;
-}
-
-.footer p {
-    margin: 5px 0;
 }
 ```
