@@ -1,3 +1,16 @@
+## Test Log
+
+| # | Test Description | Test Type | Input / Action | Expected Outcome | Actual Outcome | Result | Notes / Fix Applied |
+|---|-----------------|-----------|----------------|------------------|----------------|--------|--------------------|
+| T01 | Register with valid details | Normal / Valid | First: John, Last: Doe, Email: john@test.com, Password: Pass1234 | Account created. Success message shown. User stored in DB. | Account created message displayed. Record visible in DB. | PASS | |
+| T09 | Login with unregistered email | Erroneous | Email: nobody@test.com, Password: anything | Error: Incorrect email or password | Error message shown as expected. | PASS | Generic message avoids exposing valid emails |
+| T14 | Add item to basket | Normal | Click Add to basket on a product | Session cart updated. Basket counter appears in navbar. | Item added to session cart. Counter displays (1 items). | PASS | |
+| T18 | View checkout with empty cart | Absent / Boundary | Navigate to checkout.php with no items in cart | Your basket is empty message shown | Message displayed. No table rendered. | PASS | |
+| T26 | Customer with no orders | Absent | Log in as new user with no orders | Message: You have not placed any orders yet. Browse products | Message displayed with link to products.php. | PASS | |
+| T31 | Admin sees stock management table | Normal | Load admin dashboard | Table lists all products with stock levels and colour badges | Table rendered. Green, amber, red badges correct. | PASS | |
+| T35 | SQL injection on login | Security | Email: ' OR '1'='1 | Should not log in. Prepared statement blocks attack. | Login failed. Prepared statement prevented injection. | PASS | Prepared statements in login.php |
+
+
 Black Box test
 | Test ID | Feature      | Input                    | Expected Output         | Result |
 | ------- | ------------ | ------------------------ | ----------------------- | ------ |
