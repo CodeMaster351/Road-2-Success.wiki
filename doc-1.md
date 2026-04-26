@@ -1,4 +1,3 @@
-
 GREENFIELD LOCAL HUB
 User Feedback Questionnaire — General User (Non-Technical)
 Thank you for taking the time to test the Greenfield Local Hub website. This is a prototype of an online platform for buying fresh, locally sourced produce.
