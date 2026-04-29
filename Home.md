@@ -103,17 +103,6 @@ This ensured both **user experience** and **technical quality** were properly ev
 * 👍 Strong performance in usability and design
 * ⚠️ Improvements needed in accessibility and code documentation
 
----
-
-## 📎 Full Report
-
-For the complete detailed analysis (including tables and full responses),
-please refer to the full report:
-
-**[[Download Full Feedback Report (PDF)](https://github.com/CodeMaster351/Road-2-Success/wiki/Home/PASTE_YOUR_PDF_LINK_HERE)](PASTE_YOUR_PDF_LINK_HERE)**
-
----
-
 ## 🚀 Next Steps
 
 The feedback gathered will directly inform:
